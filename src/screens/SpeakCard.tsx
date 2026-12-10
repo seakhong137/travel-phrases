@@ -3,22 +3,24 @@ import type { Item } from '../content/types';
 import { playItem } from '../audio/speak';
 import { recognitionAvailable, listen } from '../speech/recognize';
 import { createRecorder, type Recorder } from '../speech/recorder';
-import { matchSpeech } from '../speech/match';
+import { matchSpeech, type MatchResult } from '../speech/match';
 import { saveRecording } from '../storage/db';
 import { NoVoiceHint } from './NoVoiceHint';
 
-type Phase = 'idle' | 'recording' | 'done';
+type Phase = 'idle' | 'starting' | 'recording' | 'done';
+type Heard = Promise<string[]> & { stop?: () => void };
 
 export function SpeakCard({ item, onResult }: { item: Item; onResult: (pass: boolean) => void }) {
   const [phase, setPhase] = useState<Phase>('idle');
   const [error, setError] = useState('');
-  const [result, setResult] = useState<{ pass: boolean; heard: string } | null>(null);
+  const [result, setResult] = useState<MatchResult | null>(null);
   const [selfRate, setSelfRate] = useState(false);
   const [mine, setMine] = useState<string | null>(null);
   const [noVoice, setNoVoice] = useState(false);
+  const busy = useRef(false);
   const recorder = useRef<Recorder | null>(null);
   const starting = useRef<Promise<boolean> | null>(null);
-  const heard = useRef<Promise<string[]> | null>(null);
+  const heard = useRef<Heard | null>(null);
 
   useEffect(() => () => { if (mine) URL.revokeObjectURL(mine); }, [mine]);
 
@@ -28,17 +30,22 @@ export function SpeakCard({ item, onResult }: { item: Item; onResult: (pass: boo
   };
 
   const begin = () => {
-    if (phase === 'recording') return;
+    if (busy.current) return;
+    busy.current = true;
     setError('');
     setResult(null);
     setSelfRate(false);
-    setPhase('recording');
+    setPhase('starting');
     const rec = createRecorder();
     recorder.current = rec;
-    heard.current = recognitionAvailable() ? listen(item.lang) : null;
-    heard.current?.catch(() => {});
     starting.current = rec.start().then(
-      () => true,
+      () => {
+        // Only start recognising once the mic is really open, so the first syllable isn't lost.
+        heard.current = recognitionAvailable() ? listen(item.lang) : null;
+        heard.current?.catch(() => {});
+        setPhase('recording');
+        return true;
+      },
       (e: Error) => {
         setError(
           e.message === 'mic-denied'
@@ -46,6 +53,9 @@ export function SpeakCard({ item, onResult }: { item: Item; onResult: (pass: boo
             : 'The microphone is not available on this device.',
         );
         setPhase('idle');
+        // You can still say it out loud and judge it against the original.
+        setSelfRate(true);
+        busy.current = false;
         return false;
       },
     );
@@ -56,18 +66,21 @@ export function SpeakCard({ item, onResult }: { item: Item; onResult: (pass: boo
     const ok = await starting.current;
     starting.current = null;
     if (!ok || !recorder.current) return;
+    heard.current?.stop?.();
     const blob = await recorder.current.stop();
     recorder.current = null;
+    busy.current = false;
     void saveRecording(item.lang, item.id, blob);
     if (typeof URL.createObjectURL === 'function') setMine(URL.createObjectURL(blob));
     setPhase('done');
     if (heard.current) {
       try {
-        const alts = await heard.current;
-        const r = matchSpeech(item.text, alts, item.lang);
-        setResult(r);
-        onResult(r.pass);
-        return;
+        const r = matchSpeech(item.text, await heard.current, item.lang);
+        if (!r.unsure) {
+          setResult(r);
+          onResult(r.pass);
+          return;
+        }
       } catch {
         // recognition failed: fall back to comparing by ear
       }
@@ -103,14 +116,14 @@ export function SpeakCard({ item, onResult }: { item: Item; onResult: (pass: boo
         onPointerLeave={() => void end()}
         onContextMenu={(e) => e.preventDefault()}
       >
-        {phase === 'recording' ? '● Recording… release to stop' : '🎙️ Hold to speak'}
+        {phase === 'recording' ? '● Recording… release to stop' : phase === 'starting' ? 'Opening mic…' : '🎙️ Hold to speak'}
       </button>
       {error && <p class="bad">{error}</p>}
       {result?.pass && <p class="ok">Understood ✓</p>}
       {result && !result.pass && <p class="bad">Heard: {result.heard || '(nothing)'}</p>}
       {selfRate && (
         <div>
-          <p class="muted">Compare the two recordings. How did it sound?</p>
+          <p class="muted">{error ? 'Say it out loud, then judge it against the original.' : 'Compare the two recordings. How did it sound?'}</p>
           <div class="row">
             <button onClick={() => rateSelf(true)}>Sounded right</button>
             <button onClick={() => rateSelf(false)}>Not yet</button>

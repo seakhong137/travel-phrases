@@ -6,7 +6,7 @@ import { todayLocal } from '../learn/date';
 import { exportBackup, importBackup } from '../storage/backup';
 
 export function Progress() {
-  const { settings, progress, reloadProgress } = useAppState();
+  const { settings, progress, reloadAll } = useAppState();
   const [message, setMessage] = useState('');
   const today = todayLocal();
   const items = getItems(settings.lang);
@@ -32,7 +32,7 @@ export function Progress() {
     if (!file) return;
     const res = await importBackup(await file.text());
     if (res.ok) {
-      await reloadProgress();
+      await reloadAll();
       setMessage('Progress restored');
     } else {
       setMessage(res.error);

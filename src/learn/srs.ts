@@ -9,12 +9,14 @@ export interface CardState {
   lapses: number;
   due: string;
   lastReviewed: string;
+  /** Day the card was first studied; used for the per-day new-card limit. */
+  introduced?: string;
 }
 
 const MIN_EASE = 1.3;
 
 export function newCard(today: string): CardState {
-  return { ease: 2.5, intervalDays: 0, reps: 0, lapses: 0, due: today, lastReviewed: '' };
+  return { ease: 2.5, intervalDays: 0, reps: 0, lapses: 0, due: today, lastReviewed: '', introduced: today };
 }
 
 export function review(s: CardState, r: Rating, today: string): CardState {
@@ -34,5 +36,7 @@ export function review(s: CardState, r: Rating, today: string): CardState {
       break;
   }
   ease = Math.max(MIN_EASE, Math.round(ease * 100) / 100);
-  return { ease, intervalDays: i, reps, lapses, due: addDays(today, i), lastReviewed: today };
+  const next: CardState = { ease, intervalDays: i, reps, lapses, due: addDays(today, i), lastReviewed: today };
+  if (s.introduced) next.introduced = s.introduced;
+  return next;
 }

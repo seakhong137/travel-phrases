@@ -1,7 +1,7 @@
 import type { Lang } from '../content/types';
 
 const TAGS: Record<Lang, string> = { vi: 'vi-VN', zh: 'zh-CN' };
-const DISABLING = new Set(['not-allowed', 'service-not-allowed', 'network', 'timeout']);
+const DISABLING = new Set(['not-allowed', 'service-not-allowed', 'network', 'timeout', 'audio-capture']);
 let disabled = false;
 
 interface RecResult { transcript: string }
@@ -10,7 +10,7 @@ interface Rec {
   onresult: ((e: { results: ArrayLike<ArrayLike<RecResult>> }) => void) | null;
   onerror: ((e: { error: string }) => void) | null;
   onend: (() => void) | null;
-  start(): void; abort(): void;
+  start(): void; stop(): void; abort(): void;
 }
 type RecCtor = new () => Rec;
 
@@ -32,8 +32,15 @@ export function resetRecognitionForTests(): void {
   disabled = false;
 }
 
-export function listen(lang: Lang, timeoutMs = 8000): Promise<string[]> {
-  return new Promise((resolve, reject) => {
+export type Listening = Promise<string[]> & { stop(): void };
+
+/**
+ * Start recognising speech. Call stop() when the user releases the button so iOS
+ * finalises the result; silence after stop() counts as "no-speech", not a broken service.
+ */
+export function listen(lang: Lang, timeoutMs = 8000): Listening {
+  let stopFn = () => {};
+  const p = new Promise<string[]>((resolve, reject) => {
     const C = ctor();
     if (!C) return reject(new Error('unsupported'));
     const rec = new C();
@@ -42,6 +49,7 @@ export function listen(lang: Lang, timeoutMs = 8000): Promise<string[]> {
     rec.interimResults = false;
     rec.continuous = false;
     let settled = false;
+    let stopped = false;
     const fail = (code: string) => {
       if (settled) return;
       settled = true;
@@ -50,7 +58,14 @@ export function listen(lang: Lang, timeoutMs = 8000): Promise<string[]> {
       try { rec.abort(); } catch { /* already stopped */ }
       reject(new Error(code));
     };
-    const timer = setTimeout(() => fail('timeout'), timeoutMs);
+    let timer = setTimeout(() => fail('timeout'), timeoutMs);
+    stopFn = () => {
+      if (settled || stopped) return;
+      stopped = true;
+      clearTimeout(timer);
+      timer = setTimeout(() => fail('no-speech'), 3000);
+      try { rec.stop(); } catch { /* not started */ }
+    };
     rec.onresult = (e) => {
       if (settled) return;
       settled = true;
@@ -62,4 +77,5 @@ export function listen(lang: Lang, timeoutMs = 8000): Promise<string[]> {
     rec.onend = () => fail('no-speech');
     rec.start();
   });
+  return Object.assign(p, { stop: () => stopFn() });
 }

@@ -14,7 +14,7 @@ function split(items: Item[], states: Record<string, CardState>, today: string, 
   const fresh = items
     .filter((i) => !states[i.id])
     .sort((a, b) => (a.kind === b.kind ? a.priority - b.priority : a.kind === 'phrase' ? -1 : 1))
-    .slice(0, Math.max(0, newLimit));
+    .slice(0, Math.max(0, newLimit - Object.values(states).filter((s) => s.introduced === today).length));
   return { due, fresh };
 }
 

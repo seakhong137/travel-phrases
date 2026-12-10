@@ -7,7 +7,7 @@ const mk = (n: number, kind: 'phrase' | 'sign' = 'phrase'): Item => ({
   id: `vi-${kind}-${String(n).padStart(3, '0')}`, lang: 'vi', kind, text: `t${n}`,
   meaning: `m${n}`, situation: 'greetings', priority: n, checked: false,
 });
-const st = (due: string, reps = 1): CardState => ({ ...newCard(T), due, reps, intervalDays: 1 });
+const st = (due: string, reps = 1): CardState => ({ ...newCard('2026-11-01'), due, reps, intervalDays: 1 });
 const items = [...Array.from({ length: 30 }, (_, i) => mk(i + 1)), mk(1, 'sign'), mk(2, 'sign')];
 
 test('due cards first, oldest due first, ties by priority', () => {

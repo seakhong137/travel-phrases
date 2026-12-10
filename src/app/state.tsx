@@ -21,6 +21,8 @@ export interface AppState {
   updateSettings(patch: Partial<Settings>): void;
   recordReview(itemId: string, rating: Rating): Promise<void>;
   reloadProgress(): Promise<void>;
+  /** Re-read settings and progress from storage (after restoring a backup). */
+  reloadAll(): Promise<void>;
   go(screen: Screen): void;
 }
 
@@ -90,13 +92,19 @@ export function AppStateProvider({ children }: { children: ComponentChildren }) 
     setProgress(await loadProgress(settings.lang));
   }, [settings.lang]);
 
+  const reloadAll = useCallback(async () => {
+    const s = await loadSettings();
+    setSettings(s);
+    setProgress(await loadProgress(s.lang));
+  }, []);
+
   const go = useCallback((s: Screen) => {
     location.hash = s === 'home' ? '' : `#/${s}`;
     setScreen(s);
   }, []);
 
   return (
-    <Ctx.Provider value={{ ready, screen, settings, progress, setLang, setNewPerDay, updateSettings, recordReview, reloadProgress, go }}>
+    <Ctx.Provider value={{ ready, screen, settings, progress, setLang, setNewPerDay, updateSettings, recordReview, reloadProgress, reloadAll, go }}>
       {children}
     </Ctx.Provider>
   );

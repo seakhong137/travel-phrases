@@ -2077,7 +2077,7 @@
   "id": "vi-phrase-207",
   "lang": "vi",
   "kind": "phrase",
-  "text": "Có thể đổi phòng không?",
+  "text": "Tôi đổi phòng được không?",
   "meaning": "Can I change rooms?",
   "situation": "hotel",
   "priority": 207,
@@ -3099,10 +3099,11 @@
   "id": "vi-sign-015",
   "lang": "vi",
   "kind": "sign",
-  "text": "Khuyến mãi",
+  "text": "Khuyến mại",
   "meaning": "Special offer",
   "situation": "shopping",
   "priority": 15,
+  "note": "Hanoi signs usually say \"khuyến mại\"; the South says \"khuyến mãi\"",
   "checked": false
  },
  {
