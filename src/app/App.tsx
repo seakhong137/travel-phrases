@@ -2,6 +2,8 @@ import './styles.css';
 import { AppStateProvider, useAppState, type Screen } from './state';
 import { Home } from '../screens/Home';
 import { Settings } from '../screens/Settings';
+import { Practice } from '../screens/Practice';
+import { Speak } from '../screens/Speak';
 
 const NAV: { screen: Screen; label: string; icon: string }[] = [
   { screen: 'speak', label: 'Speak', icon: '🎙️' },
@@ -15,6 +17,8 @@ function Body() {
   if (!ready) return <p class="muted">Loading…</p>;
   switch (screen) {
     case 'settings': return <Settings />;
+    case 'practice': return <Practice />;
+    case 'speak': return <Speak />;
     default: return <Home />;
   }
 }
