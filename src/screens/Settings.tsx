@@ -1,12 +1,30 @@
+import { useEffect, useState } from 'preact/hooks';
 import { useAppState } from '../app/state';
+import { listFreeModels } from '../ai/openrouter';
+import { DEFAULT_MODEL } from '../ai/scenarios';
+import type { Lang } from '../content/types';
+
+const NAMES: Record<Lang, string> = { vi: 'Vietnamese', zh: 'Chinese' };
 
 export function Settings() {
-  const { settings, setNewPerDay } = useAppState();
+  const { settings, setNewPerDay, updateSettings } = useAppState();
+  const [keyDraft, setKeyDraft] = useState('');
+  const [models, setModels] = useState<{ id: string; name: string }[]>([]);
+
+  useEffect(() => { listFreeModels().then(setModels).catch(() => setModels([])); }, []);
+
+  const saveKey = () => {
+    const k = keyDraft.trim();
+    if (!k) return;
+    updateSettings({ openrouterKey: k });
+    setKeyDraft('');
+  };
+
   return (
     <section>
       <h2>Settings</h2>
       {(['vi', 'zh'] as const).map((l) => {
-        const label = `New ${l === 'vi' ? 'Vietnamese' : 'Chinese'} phrases per day`;
+        const label = `New ${NAMES[l]} phrases per day`;
         return (
           <label class="field" key={l}>
             <span>{label}: <strong>{settings.newPerDay[l]}</strong></span>
@@ -15,6 +33,47 @@ export function Settings() {
               value={settings.newPerDay[l]}
               onInput={(e) => setNewPerDay(l, Number((e.target as HTMLInputElement).value))}
             />
+          </label>
+        );
+      })}
+
+      <h3>AI conversation (free)</h3>
+      <p class="muted">
+        Uses your own free OpenRouter account. Get a key at openrouter.ai → Keys. The key stays on this phone only and is never
+        put in backups.
+      </p>
+      {settings.openrouterKey && (
+        <p class="ok">Key saved (ends in {settings.openrouterKey.slice(-4)})</p>
+      )}
+      <label class="field">
+        <span>{settings.openrouterKey ? 'Replace key' : 'Paste your key'}</span>
+        <input
+          type="password" autocomplete="off" aria-label="OpenRouter key" placeholder="sk-or-…" value={keyDraft}
+          onInput={(e) => setKeyDraft((e.target as HTMLInputElement).value)}
+        />
+      </label>
+      <div class="row">
+        <button class="primary" onClick={saveKey}>Save key</button>
+        {settings.openrouterKey && (
+          <button onClick={() => updateSettings({ openrouterKey: undefined })}>Remove key</button>
+        )}
+      </div>
+      {(['vi', 'zh'] as const).map((l) => {
+        const value = settings.aiModel?.[l] ?? DEFAULT_MODEL[l];
+        const options = models.some((m) => m.id === value) || !models.length
+          ? models
+          : [{ id: value, name: `${value} (not in today's free list)` }, ...models];
+        return (
+          <label class="field" key={`m-${l}`}>
+            <span>AI model for {NAMES[l]}</span>
+            <select
+              aria-label={`AI model for ${NAMES[l]}`} value={value}
+              onChange={(e) => updateSettings({
+                aiModel: { ...DEFAULT_MODEL, ...settings.aiModel, [l]: (e.target as HTMLSelectElement).value },
+              })}
+            >
+              {options.map((m) => <option key={m.id} value={m.id}>{m.name}</option>)}
+            </select>
           </label>
         );
       })}

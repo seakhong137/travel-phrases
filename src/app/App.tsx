@@ -7,6 +7,7 @@ import { Speak } from '../screens/Speak';
 import { Phrasebook } from '../screens/Phrasebook';
 import { Read } from '../screens/Read';
 import { Progress } from '../screens/Progress';
+import { Talk } from '../screens/Talk';
 
 const NAV: { screen: Screen; label: string; icon: string }[] = [
   { screen: 'speak', label: 'Speak', icon: '🎙️' },
@@ -25,6 +26,7 @@ function Body() {
     case 'phrasebook': return <Phrasebook />;
     case 'read': return <Read />;
     case 'progress': return <Progress />;
+    case 'talk': return <Talk />;
     default: return <Home />;
   }
 }
