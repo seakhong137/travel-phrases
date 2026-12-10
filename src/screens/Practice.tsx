@@ -44,8 +44,11 @@ export function Practice() {
   };
 
   return (
-    <section>
-      <p class="muted">{pos + 1} / {queue.length}{card.isNew ? ' · new' : ''}</p>
+    <section class="practice">
+      <div class="progress-head">
+        <div class="bar" aria-hidden="true"><span style={{ width: `${(pos / queue.length) * 100}%` }} /></div>
+        <p class="muted">{pos + 1} / {queue.length}{card.isNew ? ' · new' : ''}</p>
+      </div>
       {card.mode === 'speak' ? (
         <>
           <SpeakCard key={`${pos}-${item.id}`} item={item} onResult={setSpoke} />
@@ -54,16 +57,20 @@ export function Practice() {
           )}
         </>
       ) : (
-        <div class="card" key={`${pos}-${item.id}`}>
+        <div class="card flash" key={`${pos}-${item.id}`}>
+          {card.isNew && <p class="eyebrow">New phrase</p>}
           <p class="target">{item.text}</p>
           {item.romanization && <p class="roman">{item.romanization}</p>}
-          <button onClick={async () => setNoVoice((await playItem(item)) === 'no-voice')}>▶ Play</button>
+          <div class="row listen">
+            <button onClick={async () => setNoVoice((await playItem(item)) === 'no-voice')}>▶ Play</button>
+            <button aria-label="Play slowly" onClick={async () => setNoVoice((await playItem(item, true)) === 'no-voice')}>🐢 Slow</button>
+          </div>
           {noVoice && <NoVoiceHint lang={lang} />}
           {revealed ? (
             <>
               <p class="meaning">{item.meaning}</p>
               {item.note && <p class="muted">{item.note}</p>}
-              <div class="row">
+              <div class="row ratings">
                 {RATINGS.map(({ r, label }) => <button key={r} onClick={() => next(r)}>{label}</button>)}
               </div>
             </>

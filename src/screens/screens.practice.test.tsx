@@ -146,6 +146,6 @@ test('Practice speak turn rates a failed attempt as Again', async () => {
 test('Speak screen filters phrases by situation', async () => {
   location.hash = '#/speak';
   render(<App />);
-  fireEvent.click(await screen.findByRole('button', { name: 'food' }));
+  fireEvent.click(await screen.findByRole('button', { name: /Food & drink/ }));
   expect(await screen.findByText(/Cho tôi xem thực đơn/)).toBeTruthy();
 });

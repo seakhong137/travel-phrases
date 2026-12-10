@@ -24,8 +24,8 @@ export function SpeakCard({ item, onResult }: { item: Item; onResult: (pass: boo
 
   useEffect(() => () => { if (mine) URL.revokeObjectURL(mine); }, [mine]);
 
-  const playOriginal = async () => {
-    const r = await playItem(item);
+  const playOriginal = async (slow = false) => {
+    const r = await playItem(item, slow);
     setNoVoice(r === 'no-voice');
   };
 
@@ -102,8 +102,9 @@ export function SpeakCard({ item, onResult }: { item: Item; onResult: (pass: boo
       <p class="target">{item.text}</p>
       {item.romanization && <p class="roman">{item.romanization}</p>}
       <p class="muted">{item.meaning}</p>
-      <div class="row">
-        <button aria-label="Play original" onClick={playOriginal}>▶ Play original</button>
+      <div class="row listen">
+        <button aria-label="Play original" onClick={() => playOriginal()}>▶ Play original</button>
+        <button aria-label="Play slowly" onClick={() => playOriginal(true)}>🐢 Slow</button>
         {phase === 'done' && <button aria-label="Play mine" onClick={playMine}>▶ Play mine</button>}
       </div>
       {noVoice && <NoVoiceHint lang={item.lang} />}

@@ -23,13 +23,14 @@ export interface AppState {
   reloadProgress(): Promise<void>;
   /** Re-read settings and progress from storage (after restoring a backup). */
   reloadAll(): Promise<void>;
-  go(screen: Screen): void;
+  /** Open a screen; `topic` opens Phrasebook on one situation. */
+  go(screen: Screen, topic?: string): void;
 }
 
 const Ctx = createContext<AppState | null>(null);
 
 function screenFromHash(): Screen {
-  const s = location.hash.replace(/^#\/?/, '') as Screen;
+  const s = location.hash.replace(/^#\/?/, '').split('?')[0] as Screen;
   return SCREENS.includes(s) ? s : 'home';
 }
 
@@ -98,8 +99,8 @@ export function AppStateProvider({ children }: { children: ComponentChildren }) 
     setProgress(await loadProgress(s.lang));
   }, []);
 
-  const go = useCallback((s: Screen) => {
-    location.hash = s === 'home' ? '' : `#/${s}`;
+  const go = useCallback((s: Screen, topic?: string) => {
+    location.hash = s === 'home' ? '' : `#/${s}${topic ? `?topic=${encodeURIComponent(topic)}` : ''}`;
     setScreen(s);
   }, []);
 

@@ -8,12 +8,14 @@ import { Phrasebook } from '../screens/Phrasebook';
 import { Read } from '../screens/Read';
 import { Progress } from '../screens/Progress';
 import { Talk } from '../screens/Talk';
+import { Icon, type IconName } from './Icon';
 
-const NAV: { screen: Screen; label: string; icon: string }[] = [
-  { screen: 'speak', label: 'Speak', icon: '🎙️' },
-  { screen: 'phrasebook', label: 'Phrasebook', icon: '📖' },
-  { screen: 'read', label: 'Read', icon: '👀' },
-  { screen: 'progress', label: 'Progress', icon: '📈' },
+const NAV: { screen: Screen; label: string; icon: IconName }[] = [
+  { screen: 'home', label: 'Home', icon: 'home' },
+  { screen: 'speak', label: 'Speak', icon: 'mic' },
+  { screen: 'phrasebook', label: 'Phrasebook', icon: 'book' },
+  { screen: 'read', label: 'Read', icon: 'eye' },
+  { screen: 'progress', label: 'Progress', icon: 'chart' },
 ];
 
 function Body() {
@@ -36,14 +38,16 @@ function Shell() {
   return (
     <div class="app">
       <header class="top">
-        <button class="link" onClick={() => go('home')}><h1>Travel Phrases</h1></button>
-        <button class="icon" aria-label="Settings" onClick={() => go('settings')}>⚙️</button>
+        <button class="link brand" onClick={() => go('home')}>
+          <span class="logo" aria-hidden="true">✈</span><h1>Travel Phrases</h1>
+        </button>
+        <button class="icon" aria-label="Settings" onClick={() => go('settings')}><Icon name="sliders" /></button>
       </header>
       <main><Body /></main>
       <nav class="bottom">
         {NAV.map((n) => (
           <button key={n.screen} class={screen === n.screen ? 'on' : ''} aria-label={n.label} onClick={() => go(n.screen)}>
-            <span aria-hidden="true">{n.icon}</span>
+            <Icon name={n.icon} />
             <small aria-hidden="true">{n.label}</small>
           </button>
         ))}

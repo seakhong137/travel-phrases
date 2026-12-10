@@ -35,9 +35,11 @@ export function waitForVoices(timeoutMs = 2000): Promise<SpeechSynthesisVoice[]>
   });
 }
 
-function playFile(path: string): Promise<void> {
+function playFile(path: string, rate: number): Promise<void> {
   return new Promise((resolve, reject) => {
     const audio = new Audio(`${import.meta.env.BASE_URL}audio/${path}`);
+    audio.playbackRate = rate;
+    (audio as HTMLAudioElement & { preservesPitch: boolean }).preservesPitch = true;
     audio.onended = () => resolve();
     audio.onerror = () => reject(new Error('audio-file'));
     audio.play().catch(reject);
@@ -60,17 +62,18 @@ async function speak(text: string, lang: Lang, rate: number): Promise<'tts' | 'n
   return 'tts';
 }
 
-export async function playItem(item: Item, rate = 0.9): Promise<'file' | 'tts' | 'no-voice'> {
+/** Play a phrase: the recorded file if there is one, else the phone's voice. */
+export async function playItem(item: Item, slow = false): Promise<'file' | 'tts' | 'no-voice'> {
   const file = FILES[item.id];
   if (file) {
     try {
-      await playFile(file);
+      await playFile(file, slow ? 0.7 : 1);
       return 'file';
     } catch {
       // fall through to the phone's voice
     }
   }
-  return speak(item.text, item.lang, rate);
+  return speak(item.text, item.lang, slow ? 0.6 : 0.9);
 }
 
 /** Speak any text (tone examples, AI replies) with the phone's voice. */

@@ -36,13 +36,13 @@ test('Phrasebook search finds the toilet phrase', async () => {
 
 test('Phrasebook browse by situation', async () => {
   await open('#/phrasebook');
-  fireEvent.click(await screen.findByRole('button', { name: 'emergency' }));
+  fireEvent.click(await screen.findByRole('button', { name: /Emergency/ }));
   expect(await screen.findByText('Cứu tôi với!')).toBeTruthy();
 });
 
 test('star toggles a favourite and the Favourites filter shows it', async () => {
   await open('#/phrasebook');
-  fireEvent.click(await screen.findByRole('button', { name: 'greetings' }));
+  fireEvent.click(await screen.findByRole('button', { name: /Greetings/ }));
   fireEvent.click(await screen.findByRole('button', { name: 'Favourite Xin chào' }));
   await waitFor(async () => expect(await loadFavourites('vi')).toEqual(['vi-phrase-001']));
   fireEvent.click(screen.getByRole('button', { name: 'Favourites' }));

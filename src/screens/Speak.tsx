@@ -2,6 +2,7 @@ import { useMemo, useState } from 'preact/hooks';
 import { useAppState } from '../app/state';
 import { getItems } from '../content/index';
 import { SITUATIONS, type Situation } from '../content/types';
+import { SITUATION_INFO } from '../content/situations';
 import { SpeakCard } from './SpeakCard';
 
 export function Speak() {
@@ -28,7 +29,9 @@ export function Speak() {
       <h2>Speak</h2>
       <div class="chips">
         {(['all', ...SITUATIONS] as const).map((s) => (
-          <button key={s} class={situation === s ? 'on' : ''} aria-label={s} onClick={() => choose(s)}>{s}</button>
+          <button key={s} class={situation === s ? 'on' : ''} onClick={() => choose(s)}>
+            {s === 'all' ? 'All' : `${SITUATION_INFO[s].emoji[lang]} ${SITUATION_INFO[s].label}`}
+          </button>
         ))}
       </div>
       {item && <SpeakCard key={item.id} item={item} onResult={onResult} />}

@@ -4,3 +4,4 @@ dist
 .superpowers
 .env.local
 samples
+.venv
