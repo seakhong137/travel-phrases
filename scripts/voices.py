@@ -9,6 +9,7 @@ Setup once:  python3 -m venv .venv && .venv/bin/pip install edge-tts
 Chosen voices live in scripts/voices.json.
 """
 import asyncio
+import hashlib
 import json
 import sys
 from pathlib import Path
@@ -16,6 +17,11 @@ from pathlib import Path
 import edge_tts
 
 ROOT = Path(__file__).resolve().parent.parent
+
+
+def versioned(rel: str, out: Path) -> str:
+    """Manifest entry with a content hash, so a re-recorded file gets a new URL and stale offline copies are replaced."""
+    return f"{rel}?v={hashlib.md5(out.read_bytes()).hexdigest()[:8]}"
 
 SAMPLE_VOICES = {
     "vi": ["vi-VN-HoaiMyNeural", "vi-VN-NamMinhNeural"],
@@ -64,7 +70,7 @@ async def generate_all(force: bool, only: set[str] | None) -> None:
             rel = f"{lang}/{item['id']}.mp3"
             out = ROOT / "public/audio" / rel
             if not force and out.exists() and out.stat().st_size > 2000:
-                manifest[item["id"]] = rel
+                manifest[item["id"]] = versioned(rel, out)
                 continue
             jobs.append((item, rel, out, chosen[lang]))
 
@@ -84,7 +90,7 @@ async def generate_all(force: bool, only: set[str] | None) -> None:
                 failed.append(item["id"])
                 print("failed:", e, flush=True)
                 return
-        manifest[item["id"]] = rel
+        manifest[item["id"]] = versioned(rel, out)
         done += 1
         if done % 25 == 0:
             save_manifest()

@@ -9,6 +9,8 @@ import { Read } from '../screens/Read';
 import { Progress } from '../screens/Progress';
 import { Talk } from '../screens/Talk';
 import { Icon, type IconName } from './Icon';
+import { useEffect } from 'preact/hooks';
+import { startOfflineAudio } from '../audio/offline';
 
 const NAV: { screen: Screen; label: string; icon: IconName }[] = [
   { screen: 'home', label: 'Home', icon: 'home' },
@@ -35,6 +37,13 @@ function Body() {
 
 function Shell() {
   const { screen, go } = useAppState();
+  // Fetch any recordings not yet saved, in the background, separate from app updates.
+  useEffect(() => {
+    const run = () => { if (navigator.onLine !== false) void startOfflineAudio(); };
+    run();
+    window.addEventListener('online', run);
+    return () => window.removeEventListener('online', run);
+  }, []);
   return (
     <div class="app">
       <header class="top">

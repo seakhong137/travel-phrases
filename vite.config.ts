@@ -9,12 +9,23 @@ export default defineConfig({
     preact(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['apple-touch-icon.png', 'icons/*.png', 'audio/**/*'],
+      includeAssets: ['apple-touch-icon.png', 'icons/*.png'],
       workbox: {
-        globPatterns: ['**/*.{js,css,html,json,png,svg,mp3,m4a}'],
+        // Only the app itself is in the update, so new versions switch over in seconds.
+        // Recordings are saved separately by src/audio/offline.ts into the cache below.
+        globPatterns: ['**/*.{js,css,html,json,png,svg}'],
+        globIgnores: ['audio/**'],
         navigateFallback: 'index.html',
         // AI requests always go to the network, never the cache.
-        runtimeCaching: [{ urlPattern: /^https:\/\/openrouter\.ai\//, handler: 'NetworkOnly' }],
+        runtimeCaching: [
+          { urlPattern: /^https:\/\/openrouter\.ai\//, handler: 'NetworkOnly' },
+          {
+            // Same name as AUDIO_CACHE in src/audio/offline.ts. Range requests: Safari asks for audio in parts.
+            urlPattern: ({ url }) => url.pathname.includes('/audio/') && url.pathname.endsWith('.mp3'),
+            handler: 'CacheFirst',
+            options: { cacheName: 'phrase-audio', rangeRequests: true, cacheableResponse: { statuses: [200] } },
+          },
+        ],
       },
       manifest: {
         name: 'Travel Phrases',

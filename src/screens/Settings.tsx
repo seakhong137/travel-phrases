@@ -3,6 +3,28 @@ import { useAppState } from '../app/state';
 import { listFreeModels } from '../ai/openrouter';
 import { DEFAULT_MODEL } from '../ai/scenarios';
 import type { Lang } from '../content/types';
+import { startOfflineAudio, useOfflineAudio } from '../audio/offline';
+
+function OfflineAudio() {
+  const s = useOfflineAudio();
+  if (typeof caches === 'undefined' || !s.total) return null;
+  const complete = s.saved === s.total;
+  return (
+    <div class="notice" role="status">
+      {complete ? (
+        <p>✓ All {s.total} recordings saved for offline</p>
+      ) : s.running ? (
+        <p>Saving audio for offline… {s.saved} of {s.total}</p>
+      ) : (
+        <>
+          <p>{s.saved} of {s.total} recordings saved for offline</p>
+          <p class="muted"><small>Keep the app open on Wi-Fi to finish.</small></p>
+          <button onClick={() => void startOfflineAudio()}>Save the rest now</button>
+        </>
+      )}
+    </div>
+  );
+}
 
 const NAMES: Record<Lang, string> = { vi: 'Vietnamese', zh: 'Chinese' };
 
@@ -23,6 +45,7 @@ export function Settings() {
   return (
     <section>
       <h2>Settings</h2>
+      <OfflineAudio />
       {(['vi', 'zh'] as const).map((l) => {
         const label = `New ${NAMES[l]} phrases per day`;
         return (
