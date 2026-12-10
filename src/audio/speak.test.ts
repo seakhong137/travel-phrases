@@ -80,3 +80,11 @@ test('playItem returns no-voice and does not speak when no voice matches', async
   expect(await p).toBe('no-voice');
   expect(spoken.length).toBe(0);
 });
+
+test('speakText speaks arbitrary text with the language voice', async () => {
+  voices = [voice('Linh', 'vi-VN')];
+  const { speakText } = await import('./speak');
+  expect(await speakText('mà', 'vi')).toBe('tts');
+  expect(spoken[0].text).toBe('mà');
+  expect(spoken[0].lang).toBe('vi-VN');
+});

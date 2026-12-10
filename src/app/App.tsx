@@ -4,6 +4,9 @@ import { Home } from '../screens/Home';
 import { Settings } from '../screens/Settings';
 import { Practice } from '../screens/Practice';
 import { Speak } from '../screens/Speak';
+import { Phrasebook } from '../screens/Phrasebook';
+import { Read } from '../screens/Read';
+import { Progress } from '../screens/Progress';
 
 const NAV: { screen: Screen; label: string; icon: string }[] = [
   { screen: 'speak', label: 'Speak', icon: '🎙️' },
@@ -19,6 +22,9 @@ function Body() {
     case 'settings': return <Settings />;
     case 'practice': return <Practice />;
     case 'speak': return <Speak />;
+    case 'phrasebook': return <Phrasebook />;
+    case 'read': return <Read />;
+    case 'progress': return <Progress />;
     default: return <Home />;
   }
 }

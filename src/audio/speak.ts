@@ -72,3 +72,8 @@ export async function playItem(item: Item, rate = 0.9): Promise<'file' | 'tts' |
   }
   return speak(item.text, item.lang, rate);
 }
+
+/** Speak any text (tone examples, AI replies) with the phone's voice. */
+export function speakText(text: string, lang: Lang, rate = 0.9): Promise<'tts' | 'no-voice'> {
+  return speak(text, lang, rate);
+}
