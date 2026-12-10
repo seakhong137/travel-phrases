@@ -1,3 +1,49 @@
+import './styles.css';
+import { AppStateProvider, useAppState, type Screen } from './state';
+import { Home } from '../screens/Home';
+import { Settings } from '../screens/Settings';
+
+const NAV: { screen: Screen; label: string; icon: string }[] = [
+  { screen: 'speak', label: 'Speak', icon: '🎙️' },
+  { screen: 'phrasebook', label: 'Phrasebook', icon: '📖' },
+  { screen: 'read', label: 'Read', icon: '👀' },
+  { screen: 'progress', label: 'Progress', icon: '📈' },
+];
+
+function Body() {
+  const { ready, screen } = useAppState();
+  if (!ready) return <p class="muted">Loading…</p>;
+  switch (screen) {
+    case 'settings': return <Settings />;
+    default: return <Home />;
+  }
+}
+
+function Shell() {
+  const { screen, go } = useAppState();
+  return (
+    <div class="app">
+      <header class="top">
+        <button class="link" onClick={() => go('home')}><h1>Travel Phrases</h1></button>
+        <button class="icon" aria-label="Settings" onClick={() => go('settings')}>⚙️</button>
+      </header>
+      <main><Body /></main>
+      <nav class="bottom">
+        {NAV.map((n) => (
+          <button key={n.screen} class={screen === n.screen ? 'on' : ''} aria-label={n.label} onClick={() => go(n.screen)}>
+            <span aria-hidden="true">{n.icon}</span>
+            <small aria-hidden="true">{n.label}</small>
+          </button>
+        ))}
+      </nav>
+    </div>
+  );
+}
+
 export function App() {
-  return <h1>Travel Phrases</h1>;
+  return (
+    <AppStateProvider>
+      <Shell />
+    </AppStateProvider>
+  );
 }

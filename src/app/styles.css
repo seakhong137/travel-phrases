@@ -1,0 +1,55 @@
+:root {
+  --bg: #fbf8f3; --card: #ffffff; --ink: #1d1b18; --muted: #6b665e;
+  --accent: #c2410c; --accent-ink: #ffffff; --ok: #15803d; --bad: #b91c1c; --line: #e7e1d7;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', sans-serif;
+  font-size: 17px; color: var(--ink); background: var(--bg);
+  -webkit-text-size-adjust: 100%;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #171512; --card: #23201c; --ink: #f3efe8; --muted: #a8a196; --line: #36312a; --accent: #f97316; --accent-ink: #1d1b18; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+button { font: inherit; color: inherit; min-height: 44px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); padding: 0 16px; cursor: pointer; }
+button.primary { background: var(--accent); color: var(--accent-ink); border: none; font-weight: 600; }
+button.big { width: 100%; min-height: 64px; font-size: 1.2rem; }
+button.secondary { width: 100%; margin-top: 12px; }
+button.link { border: none; background: none; padding: 0; min-height: auto; }
+button.icon { border: none; background: none; font-size: 1.3rem; }
+input[type='search'], input[type='text'], input[type='password'], textarea, select {
+  font: inherit; width: 100%; min-height: 44px; padding: 8px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--ink);
+}
+.app { min-height: 100dvh; display: flex; flex-direction: column; padding-top: env(safe-area-inset-top); }
+header.top { display: flex; justify-content: space-between; align-items: center; padding: 8px 16px; }
+header.top h1 { font-size: 1.2rem; margin: 0; }
+main { flex: 1; padding: 8px 16px 96px; max-width: 640px; width: 100%; margin: 0 auto; }
+nav.bottom { position: fixed; bottom: 0; left: 0; right: 0; display: flex; background: var(--card); border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom); }
+nav.bottom button { flex: 1; border: none; border-radius: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 56px; background: none; }
+nav.bottom button.on { color: var(--accent); }
+nav.bottom small { font-size: 0.7rem; }
+.lang-switch { display: flex; gap: 8px; margin: 8px 0 16px; }
+.lang-switch button { flex: 1; }
+.lang-switch button.on { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.today { font-size: 1.1rem; margin: 24px 0 16px; text-align: center; }
+.home { display: flex; flex-direction: column; min-height: 60dvh; justify-content: flex-end; }
+.field { display: flex; flex-direction: column; gap: 8px; margin: 16px 0; }
+.muted { color: var(--muted); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; margin: 12px 0; }
+.target { font-size: 1.8rem; margin: 0 0 4px; }
+.roman { color: var(--muted); margin: 0 0 8px; }
+.row { display: flex; gap: 8px; flex-wrap: wrap; }
+.row > button { flex: 1; }
+.ok { color: var(--ok); } .bad { color: var(--bad); }
+.chips { display: flex; gap: 6px; overflow-x: auto; padding: 4px 0; }
+.chips button { white-space: nowrap; min-height: 36px; border-radius: 18px; }
+.chips button.on { background: var(--accent); color: var(--accent-ink); border: none; }
+.list { list-style: none; padding: 0; margin: 0; }
+.list li { display: flex; align-items: center; gap: 8px; border-bottom: 1px solid var(--line); padding: 8px 0; }
+.list li .grow { flex: 1; min-width: 0; }
+.show { font-size: 2.6rem; text-align: center; margin: 32px 0; line-height: 1.3; }
+.tip { background: #fff3e0; color: #7c2d12; border-radius: 12px; padding: 8px 12px; margin: 6px 0; }
+@media (prefers-color-scheme: dark) { .tip { background: #3b2410; color: #fed7aa; } }
+.bubble { padding: 10px 14px; border-radius: 16px; margin: 6px 0; max-width: 85%; }
+.bubble.ai { background: var(--card); border: 1px solid var(--line); }
+.bubble.me { background: var(--accent); color: var(--accent-ink); margin-left: auto; }
+.notice { border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; margin: 8px 0; }
