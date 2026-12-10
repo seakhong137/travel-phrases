@@ -1,0 +1,3428 @@
+[
+ {
+  "id": "vi-phrase-001",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Xin chào",
+  "meaning": "Hello",
+  "situation": "greetings",
+  "priority": 1,
+  "note": "Works with anyone, any time of day",
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-002",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cảm ơn",
+  "meaning": "Thank you",
+  "situation": "greetings",
+  "priority": 2,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-003",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Xin lỗi",
+  "meaning": "Sorry / Excuse me",
+  "situation": "greetings",
+  "priority": 3,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-004",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Vâng",
+  "meaning": "Yes (polite)",
+  "situation": "greetings",
+  "priority": 4,
+  "note": "Northern polite \"yes\"",
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-005",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Không",
+  "meaning": "No",
+  "situation": "greetings",
+  "priority": 5,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-006",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Không có gì",
+  "meaning": "You're welcome",
+  "situation": "greetings",
+  "priority": 6,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-007",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Làm ơn",
+  "meaning": "Please",
+  "situation": "greetings",
+  "priority": 7,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-008",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi không hiểu",
+  "meaning": "I don't understand",
+  "situation": "greetings",
+  "priority": 8,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-009",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Anh có nói tiếng Anh không?",
+  "meaning": "Do you speak English? (to a man)",
+  "situation": "greetings",
+  "priority": 9,
+  "note": "Use \"chị\" instead of \"anh\" for a woman",
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-010",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Làm ơn nói chậm lại",
+  "meaning": "Please speak more slowly",
+  "situation": "greetings",
+  "priority": 10,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-011",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cảm ơn nhiều",
+  "meaning": "Thank you very much",
+  "situation": "greetings",
+  "priority": 11,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-012",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Bao nhiêu tiền?",
+  "meaning": "How much is it?",
+  "situation": "numbers",
+  "priority": 12,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-013",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cho tôi xem thực đơn",
+  "meaning": "Can I see the menu, please?",
+  "situation": "food",
+  "priority": 13,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-014",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cho tôi cái này",
+  "meaning": "I'll have this one",
+  "situation": "food",
+  "priority": 14,
+  "note": "Point at the menu",
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-015",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Em ơi!",
+  "meaning": "Excuse me! (calling a young server)",
+  "situation": "food",
+  "priority": 15,
+  "note": "How you call staff in a restaurant",
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-016",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Em ơi, tính tiền",
+  "meaning": "The bill, please!",
+  "situation": "food",
+  "priority": 16,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-017",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Không cay",
+  "meaning": "Not spicy",
+  "situation": "food",
+  "priority": 17,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-018",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi muốn ăn phở",
+  "meaning": "I want to eat phở",
+  "situation": "food",
+  "priority": 18,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-019",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Nhà vệ sinh ở đâu?",
+  "meaning": "Where is the toilet?",
+  "situation": "transport",
+  "priority": 19,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-020",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cho tôi đến địa chỉ này",
+  "meaning": "Take me to this address, please",
+  "situation": "transport",
+  "priority": 20,
+  "note": "Show the address on your phone",
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-021",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Đi thẳng",
+  "meaning": "Go straight",
+  "situation": "transport",
+  "priority": 21,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-022",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Rẽ trái",
+  "meaning": "Turn left",
+  "situation": "transport",
+  "priority": 22,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-023",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Rẽ phải",
+  "meaning": "Turn right",
+  "situation": "transport",
+  "priority": 23,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-024",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Dừng ở đây",
+  "meaning": "Stop here",
+  "situation": "transport",
+  "priority": 24,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-025",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi có đặt phòng",
+  "meaning": "I have a reservation",
+  "situation": "hotel",
+  "priority": 25,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-026",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cái này bao nhiêu tiền?",
+  "meaning": "How much is this?",
+  "situation": "shopping",
+  "priority": 26,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-027",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Đắt quá",
+  "meaning": "Too expensive!",
+  "situation": "shopping",
+  "priority": 27,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-028",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Bớt cho tôi một chút",
+  "meaning": "Give me a little discount",
+  "situation": "shopping",
+  "priority": 28,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-029",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi chỉ xem thôi",
+  "meaning": "I'm just looking",
+  "situation": "shopping",
+  "priority": 29,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-030",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi lấy cái này",
+  "meaning": "I'll take this one",
+  "situation": "shopping",
+  "priority": 30,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-031",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cứu tôi với!",
+  "meaning": "Help me!",
+  "situation": "emergency",
+  "priority": 31,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-032",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Gọi cảnh sát!",
+  "meaning": "Call the police!",
+  "situation": "emergency",
+  "priority": 32,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-033",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Gọi xe cấp cứu!",
+  "meaning": "Call an ambulance!",
+  "situation": "emergency",
+  "priority": 33,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-034",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi bị lạc",
+  "meaning": "I'm lost",
+  "situation": "emergency",
+  "priority": 34,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-035",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Chào anh",
+  "meaning": "Hello (to a man your age or older)",
+  "situation": "greetings",
+  "priority": 35,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-036",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "không",
+  "meaning": "zero",
+  "situation": "numbers",
+  "priority": 36,
+  "note": "Same word as \"no\"",
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-037",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Ngon quá",
+  "meaning": "Delicious!",
+  "situation": "food",
+  "priority": 37,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-038",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Ga tàu ở đâu?",
+  "meaning": "Where is the train station?",
+  "situation": "transport",
+  "priority": 38,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-039",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Đây là hộ chiếu của tôi",
+  "meaning": "Here is my passport",
+  "situation": "hotel",
+  "priority": 39,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-040",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Rẻ hơn được không?",
+  "meaning": "Can it be cheaper?",
+  "situation": "shopping",
+  "priority": 40,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-041",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi bị ốm",
+  "meaning": "I'm sick",
+  "situation": "emergency",
+  "priority": 41,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-042",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Anh từ đâu đến?",
+  "meaning": "Where are you from? (to a man)",
+  "situation": "smalltalk",
+  "priority": 42,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-043",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Chào chị",
+  "meaning": "Hello (to a woman your age or older)",
+  "situation": "greetings",
+  "priority": 43,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-044",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "một",
+  "meaning": "one",
+  "situation": "numbers",
+  "priority": 44,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-045",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Ít cay",
+  "meaning": "A little spicy",
+  "situation": "food",
+  "priority": 45,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-046",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Điểm dừng xe buýt ở đâu?",
+  "meaning": "Where is the bus stop?",
+  "situation": "transport",
+  "priority": 46,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-047",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Còn phòng không?",
+  "meaning": "Do you have any rooms?",
+  "situation": "hotel",
+  "priority": 47,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-048",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Một trăm nghìn được không?",
+  "meaning": "Would 100,000 be OK?",
+  "situation": "shopping",
+  "priority": 48,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-049",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Bệnh viện ở đâu?",
+  "meaning": "Where is the hospital?",
+  "situation": "emergency",
+  "priority": 49,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-050",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi là khách du lịch",
+  "meaning": "I'm a tourist",
+  "situation": "smalltalk",
+  "priority": 50,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-051",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Chào em",
+  "meaning": "Hello (to someone younger)",
+  "situation": "greetings",
+  "priority": 51,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-052",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "hai",
+  "meaning": "two",
+  "situation": "numbers",
+  "priority": 52,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-053",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi ăn chay",
+  "meaning": "I'm vegetarian",
+  "situation": "food",
+  "priority": 53,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-054",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cho tôi ra sân bay",
+  "meaning": "Take me to the airport, please",
+  "situation": "transport",
+  "priority": 54,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-055",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Một đêm bao nhiêu tiền?",
+  "meaning": "How much per night?",
+  "situation": "hotel",
+  "priority": 55,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-056",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi chỉ có năm mươi nghìn",
+  "meaning": "I only have 50,000",
+  "situation": "shopping",
+  "priority": 56,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-057",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Hiệu thuốc ở đâu?",
+  "meaning": "Where is a pharmacy?",
+  "situation": "emergency",
+  "priority": 57,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-058",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi đến Việt Nam lần đầu",
+  "meaning": "It's my first time in Vietnam",
+  "situation": "smalltalk",
+  "priority": 58,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-059",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Chào ông",
+  "meaning": "Hello (to an older man)",
+  "situation": "greetings",
+  "priority": 59,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-060",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "ba",
+  "meaning": "three",
+  "situation": "numbers",
+  "priority": 60,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-061",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Không cho thịt",
+  "meaning": "No meat, please",
+  "situation": "food",
+  "priority": 61,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-062",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Có xa không?",
+  "meaning": "Is it far?",
+  "situation": "transport",
+  "priority": 62,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-063",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cho tôi một phòng đôi",
+  "meaning": "A double room, please",
+  "situation": "hotel",
+  "priority": 63,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-064",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Giá cuối cùng là bao nhiêu?",
+  "meaning": "What's your final price?",
+  "situation": "shopping",
+  "priority": 64,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-065",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi bị đau bụng",
+  "meaning": "I have a stomach ache",
+  "situation": "emergency",
+  "priority": 65,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-066",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi ở đây một tuần",
+  "meaning": "I'm here for a week",
+  "situation": "smalltalk",
+  "priority": 66,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-067",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Chào bà",
+  "meaning": "Hello (to an older woman)",
+  "situation": "greetings",
+  "priority": 67,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-068",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "bốn",
+  "meaning": "four",
+  "situation": "numbers",
+  "priority": 68,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-069",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Không đá",
+  "meaning": "No ice",
+  "situation": "food",
+  "priority": 69,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-070",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Có gần đây không?",
+  "meaning": "Is it near here?",
+  "situation": "transport",
+  "priority": 70,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-071",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cho tôi một phòng đơn",
+  "meaning": "A single room, please",
+  "situation": "hotel",
+  "priority": 71,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-072",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Mua hai cái có rẻ hơn không?",
+  "meaning": "Is it cheaper if I buy two?",
+  "situation": "shopping",
+  "priority": 72,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-073",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi bị đau đầu",
+  "meaning": "I have a headache",
+  "situation": "emergency",
+  "priority": 73,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-074",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi thích Việt Nam",
+  "meaning": "I like Vietnam",
+  "situation": "smalltalk",
+  "priority": 74,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-075",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tạm biệt",
+  "meaning": "Goodbye",
+  "situation": "greetings",
+  "priority": 75,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-076",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "năm",
+  "meaning": "five",
+  "situation": "numbers",
+  "priority": 76,
+  "note": "Same sound as \"year\"",
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-077",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Ít đường",
+  "meaning": "Less sugar",
+  "situation": "food",
+  "priority": 77,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-078",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Đi bộ được không?",
+  "meaning": "Can I walk there?",
+  "situation": "transport",
+  "priority": 78,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-079",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi ở hai đêm",
+  "meaning": "I'm staying two nights",
+  "situation": "hotel",
+  "priority": 79,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-080",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Có cỡ lớn hơn không?",
+  "meaning": "Do you have a bigger size?",
+  "situation": "shopping",
+  "priority": 80,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-081",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi bị sốt",
+  "meaning": "I have a fever",
+  "situation": "emergency",
+  "priority": 81,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-082",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Hà Nội đẹp quá",
+  "meaning": "Hanoi is so beautiful",
+  "situation": "smalltalk",
+  "priority": 82,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-083",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Hẹn gặp lại",
+  "meaning": "See you again",
+  "situation": "greetings",
+  "priority": 83,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-084",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "sáu",
+  "meaning": "six",
+  "situation": "numbers",
+  "priority": 84,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-085",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Không đường",
+  "meaning": "No sugar",
+  "situation": "food",
+  "priority": 85,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-086",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Mất bao lâu?",
+  "meaning": "How long does it take?",
+  "situation": "transport",
+  "priority": 86,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-087",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Mật khẩu wifi là gì?",
+  "meaning": "What's the wifi password?",
+  "situation": "hotel",
+  "priority": 87,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-088",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Có cỡ nhỏ hơn không?",
+  "meaning": "Do you have a smaller size?",
+  "situation": "shopping",
+  "priority": 88,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-089",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi bị tiêu chảy",
+  "meaning": "I have diarrhoea",
+  "situation": "emergency",
+  "priority": 89,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-090",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Anh tên là gì?",
+  "meaning": "What's your name? (to a man)",
+  "situation": "smalltalk",
+  "priority": 90,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-091",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Chị có nói tiếng Anh không?",
+  "meaning": "Do you speak English? (to a woman)",
+  "situation": "greetings",
+  "priority": 91,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-092",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "bảy",
+  "meaning": "seven",
+  "situation": "numbers",
+  "priority": 92,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-093",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cho tôi một chai nước",
+  "meaning": "A bottle of water, please",
+  "situation": "food",
+  "priority": 93,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-094",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Làm ơn đi chậm thôi",
+  "meaning": "Please go slower",
+  "situation": "transport",
+  "priority": 94,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-095",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Có bữa sáng không?",
+  "meaning": "Is breakfast included?",
+  "situation": "hotel",
+  "priority": 95,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-096",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Có màu khác không?",
+  "meaning": "Do you have other colours?",
+  "situation": "shopping",
+  "priority": 96,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-097",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi bị mất hộ chiếu",
+  "meaning": "I lost my passport",
+  "situation": "emergency",
+  "priority": 97,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-098",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Chị tên là gì?",
+  "meaning": "What's your name? (to a woman)",
+  "situation": "smalltalk",
+  "priority": 98,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-099",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Làm ơn nhắc lại",
+  "meaning": "Please say it again",
+  "situation": "greetings",
+  "priority": 99,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-100",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "tám",
+  "meaning": "eight",
+  "situation": "numbers",
+  "priority": 100,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-101",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cho tôi hai bát phở",
+  "meaning": "Two bowls of phở, please",
+  "situation": "food",
+  "priority": 101,
+  "note": "Northern \"bát\" = bowl",
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-102",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Đến chưa?",
+  "meaning": "Are we there yet?",
+  "situation": "transport",
+  "priority": 102,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-103",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Bữa sáng mấy giờ?",
+  "meaning": "What time is breakfast?",
+  "situation": "hotel",
+  "priority": 103,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-104",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi thử được không?",
+  "meaning": "Can I try it on?",
+  "situation": "shopping",
+  "priority": 104,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-105",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi bị mất ví",
+  "meaning": "I lost my wallet",
+  "situation": "emergency",
+  "priority": 105,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-106",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Anh làm nghề gì?",
+  "meaning": "What do you do for work?",
+  "situation": "smalltalk",
+  "priority": 106,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-107",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi nói được một chút tiếng Việt",
+  "meaning": "I speak a little Vietnamese",
+  "situation": "greetings",
+  "priority": 107,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-108",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "chín",
+  "meaning": "nine",
+  "situation": "numbers",
+  "priority": 108,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-109",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Một bát phở bò",
+  "meaning": "A bowl of beef phở",
+  "situation": "food",
+  "priority": 109,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-110",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Đi đến đây bao nhiêu tiền?",
+  "meaning": "How much to go here?",
+  "situation": "transport",
+  "priority": 110,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-111",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Mấy giờ phải trả phòng?",
+  "meaning": "What time is check-out?",
+  "situation": "hotel",
+  "priority": 111,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-112",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi không lấy",
+  "meaning": "I won't take it",
+  "situation": "shopping",
+  "priority": 112,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-113",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi bị mất điện thoại",
+  "meaning": "I lost my phone",
+  "situation": "emergency",
+  "priority": 113,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-114",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi đang học tiếng Việt",
+  "meaning": "I'm learning Vietnamese",
+  "situation": "smalltalk",
+  "priority": 114,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-115",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Không sao",
+  "meaning": "No problem / It's okay",
+  "situation": "greetings",
+  "priority": 115,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-116",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "mười",
+  "meaning": "ten",
+  "situation": "numbers",
+  "priority": 116,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-117",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cho thêm rau",
+  "meaning": "More herbs, please",
+  "situation": "food",
+  "priority": 117,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-118",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Làm ơn bật đồng hồ",
+  "meaning": "Please turn on the meter",
+  "situation": "transport",
+  "priority": 118,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-119",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi muốn trả phòng",
+  "meaning": "I'd like to check out",
+  "situation": "hotel",
+  "priority": 119,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-120",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cho tôi hai cái",
+  "meaning": "Two, please",
+  "situation": "shopping",
+  "priority": 120,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-121",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Có người lấy cắp ví của tôi",
+  "meaning": "Someone stole my wallet",
+  "situation": "emergency",
+  "priority": 121,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-122",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tiếng Việt khó quá",
+  "meaning": "Vietnamese is so hard",
+  "situation": "smalltalk",
+  "priority": 122,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-123",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Được",
+  "meaning": "OK / Can do",
+  "situation": "greetings",
+  "priority": 123,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-124",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "mười một",
+  "meaning": "eleven",
+  "situation": "numbers",
+  "priority": 124,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-125",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cho tôi thêm một cái nữa",
+  "meaning": "One more, please",
+  "situation": "food",
+  "priority": 125,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-126",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi đặt Grab rồi",
+  "meaning": "I've already booked a Grab",
+  "situation": "transport",
+  "priority": 126,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-127",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cho tôi gửi hành lý",
+  "meaning": "Can I leave my luggage here?",
+  "situation": "hotel",
+  "priority": 127,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-128",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cho tôi xin cái túi",
+  "meaning": "Can I have a bag?",
+  "situation": "shopping",
+  "priority": 128,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-129",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi cần bác sĩ",
+  "meaning": "I need a doctor",
+  "situation": "emergency",
+  "priority": 129,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-130",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Chụp ảnh giúp tôi được không?",
+  "meaning": "Could you take a photo for me?",
+  "situation": "smalltalk",
+  "priority": 130,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-131",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Được không?",
+  "meaning": "Is that OK?",
+  "situation": "greetings",
+  "priority": 131,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-132",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "mười lăm",
+  "meaning": "fifteen",
+  "situation": "numbers",
+  "priority": 132,
+  "note": "After ten, five becomes \"lăm\"",
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-133",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cho tôi đôi đũa",
+  "meaning": "Chopsticks, please",
+  "situation": "food",
+  "priority": 133,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-134",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Đây là đâu?",
+  "meaning": "Where is this? / Where am I?",
+  "situation": "transport",
+  "priority": 134,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-135",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Điều hòa bị hỏng",
+  "meaning": "The air conditioner is broken",
+  "situation": "hotel",
+  "priority": 135,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-136",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Trả bằng thẻ được không?",
+  "meaning": "Can I pay by card?",
+  "situation": "shopping",
+  "priority": 136,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-137",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Có ai nói tiếng Anh không?",
+  "meaning": "Does anyone speak English?",
+  "situation": "emergency",
+  "priority": 137,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-138",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi chụp ảnh được không?",
+  "meaning": "May I take a photo?",
+  "situation": "smalltalk",
+  "priority": 138,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-139",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Đúng rồi",
+  "meaning": "That's right",
+  "situation": "greetings",
+  "priority": 139,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-140",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "hai mươi",
+  "meaning": "twenty",
+  "situation": "numbers",
+  "priority": 140,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-141",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cho tôi cái thìa",
+  "meaning": "A spoon, please",
+  "situation": "food",
+  "priority": 141,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-142",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Chỉ đường cho tôi được không?",
+  "meaning": "Can you show me the way?",
+  "situation": "transport",
+  "priority": 142,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-143",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Không có nước nóng",
+  "meaning": "There's no hot water",
+  "situation": "hotel",
+  "priority": 143,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-144",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Chuyển khoản được không?",
+  "meaning": "Can I pay by bank transfer?",
+  "situation": "shopping",
+  "priority": 144,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-145",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi bị dị ứng",
+  "meaning": "I have an allergy",
+  "situation": "emergency",
+  "priority": 145,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-146",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Hôm nay trời đẹp",
+  "meaning": "Nice weather today",
+  "situation": "smalltalk",
+  "priority": 146,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-147",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tốt quá",
+  "meaning": "Great",
+  "situation": "greetings",
+  "priority": 147,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-148",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "hai mươi lăm",
+  "meaning": "twenty-five",
+  "situation": "numbers",
+  "priority": 148,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-149",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cái này là gì?",
+  "meaning": "What is this?",
+  "situation": "food",
+  "priority": 149,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-150",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Chỉ trên bản đồ giúp tôi",
+  "meaning": "Show me on the map, please",
+  "situation": "transport",
+  "priority": 150,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-151",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cho tôi thêm khăn tắm",
+  "meaning": "More towels, please",
+  "situation": "hotel",
+  "priority": 151,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-152",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi trả tiền mặt",
+  "meaning": "I'll pay cash",
+  "situation": "shopping",
+  "priority": 152,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-153",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cẩn thận!",
+  "meaning": "Be careful!",
+  "situation": "emergency",
+  "priority": 153,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-154",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Nóng quá",
+  "meaning": "It's so hot",
+  "situation": "smalltalk",
+  "priority": 154,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-155",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Rất vui được gặp anh",
+  "meaning": "Nice to meet you (to a man)",
+  "situation": "greetings",
+  "priority": 155,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-156",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "ba mươi",
+  "meaning": "thirty",
+  "situation": "numbers",
+  "priority": 156,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-157",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Món này có cay không?",
+  "meaning": "Is this dish spicy?",
+  "situation": "food",
+  "priority": 157,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-158",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Phố cổ ở đâu?",
+  "meaning": "Where is the Old Quarter?",
+  "situation": "transport",
+  "priority": 158,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-159",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Phòng số mấy?",
+  "meaning": "What's the room number?",
+  "situation": "hotel",
+  "priority": 159,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-160",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi không có tiền lẻ",
+  "meaning": "I don't have small change",
+  "situation": "shopping",
+  "priority": 160,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-161",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Dừng lại!",
+  "meaning": "Stop!",
+  "situation": "emergency",
+  "priority": 161,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-162",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Lạnh quá",
+  "meaning": "It's so cold",
+  "situation": "smalltalk",
+  "priority": 162,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-163",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Rất vui được gặp chị",
+  "meaning": "Nice to meet you (to a woman)",
+  "situation": "greetings",
+  "priority": 163,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-164",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "năm mươi",
+  "meaning": "fifty",
+  "situation": "numbers",
+  "priority": 164,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-165",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Món nào ngon nhất?",
+  "meaning": "Which dish is the best?",
+  "situation": "food",
+  "priority": 165,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-166",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Hồ Hoàn Kiếm ở đâu?",
+  "meaning": "Where is Hoan Kiem Lake?",
+  "situation": "transport",
+  "priority": 166,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-167",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cho tôi chìa khóa phòng",
+  "meaning": "My room key, please",
+  "situation": "hotel",
+  "priority": 167,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-168",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Chợ ở đâu?",
+  "meaning": "Where is the market?",
+  "situation": "shopping",
+  "priority": 168,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-169",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cháy!",
+  "meaning": "Fire!",
+  "situation": "emergency",
+  "priority": 169,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-170",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Trời mưa rồi",
+  "meaning": "It's raining",
+  "situation": "smalltalk",
+  "priority": 170,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-171",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Anh khỏe không?",
+  "meaning": "How are you? (to a man)",
+  "situation": "greetings",
+  "priority": 171,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-172",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "một trăm",
+  "meaning": "one hundred",
+  "situation": "numbers",
+  "priority": 172,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-173",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi bị dị ứng lạc",
+  "meaning": "I'm allergic to peanuts",
+  "situation": "food",
+  "priority": 173,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-174",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cho tôi một vé đi Hạ Long",
+  "meaning": "One ticket to Ha Long, please",
+  "situation": "transport",
+  "priority": 174,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-175",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi bị mất chìa khóa",
+  "meaning": "I lost my key",
+  "situation": "hotel",
+  "priority": 175,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-176",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Siêu thị ở đâu?",
+  "meaning": "Where is the supermarket?",
+  "situation": "shopping",
+  "priority": 176,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-177",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi bị tai nạn",
+  "meaning": "I've had an accident",
+  "situation": "emergency",
+  "priority": 177,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-178",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Anh có Zalo không?",
+  "meaning": "Do you have Zalo?",
+  "situation": "smalltalk",
+  "priority": 178,
+  "note": "Zalo is Vietnam's most popular chat app",
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-179",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi khỏe, cảm ơn",
+  "meaning": "I'm fine, thanks",
+  "situation": "greetings",
+  "priority": 179,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-180",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "hai trăm",
+  "meaning": "two hundred",
+  "situation": "numbers",
+  "priority": 180,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-181",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi bị dị ứng hải sản",
+  "meaning": "I'm allergic to seafood",
+  "situation": "food",
+  "priority": 181,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-182",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cho tôi vé khứ hồi",
+  "meaning": "A return ticket, please",
+  "situation": "transport",
+  "priority": 182,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-183",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Làm ơn dọn phòng",
+  "meaning": "Please clean the room",
+  "situation": "hotel",
+  "priority": 183,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-184",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Mấy giờ đóng cửa?",
+  "meaning": "What time do you close?",
+  "situation": "shopping",
+  "priority": 184,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-185",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Đau ở đây",
+  "meaning": "It hurts here",
+  "situation": "emergency",
+  "priority": 185,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-186",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi rất thích món ăn Việt Nam",
+  "meaning": "I love Vietnamese food",
+  "situation": "smalltalk",
+  "priority": 186,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-187",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Chúc ngủ ngon",
+  "meaning": "Good night",
+  "situation": "greetings",
+  "priority": 187,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-188",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "năm trăm",
+  "meaning": "five hundred",
+  "situation": "numbers",
+  "priority": 188,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-189",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Có bàn cho hai người không?",
+  "meaning": "Is there a table for two?",
+  "situation": "food",
+  "priority": 189,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-190",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tàu đi Lào Cai mấy giờ chạy?",
+  "meaning": "What time does the train to Lao Cai leave?",
+  "situation": "transport",
+  "priority": 190,
+  "note": "The train for Sa Pa goes to Lao Cai",
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-191",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Gọi taxi giúp tôi",
+  "meaning": "Please call a taxi for me",
+  "situation": "hotel",
+  "priority": 191,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-192",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Mấy giờ mở cửa?",
+  "meaning": "What time do you open?",
+  "situation": "shopping",
+  "priority": 192,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-193",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Đại sứ quán ở đâu?",
+  "meaning": "Where is the embassy?",
+  "situation": "emergency",
+  "priority": 193,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-194",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Ở đây có gì hay?",
+  "meaning": "What's interesting around here?",
+  "situation": "smalltalk",
+  "priority": 194,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-195",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Xin lỗi, cho tôi hỏi",
+  "meaning": "Excuse me, may I ask something?",
+  "situation": "greetings",
+  "priority": 195,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-196",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "một nghìn",
+  "meaning": "one thousand",
+  "situation": "numbers",
+  "priority": 196,
+  "note": "Northern; the South says \"ngàn\"",
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-197",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cho tôi mang về",
+  "meaning": "To take away, please",
+  "situation": "food",
+  "priority": 197,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-198",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Xe này có đi phố cổ không?",
+  "meaning": "Does this go to the Old Quarter?",
+  "situation": "transport",
+  "priority": 198,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-199",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Có giặt là không?",
+  "meaning": "Is there a laundry service?",
+  "situation": "hotel",
+  "priority": 199,
+  "note": "Northern \"giặt là\"",
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-200",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Đẹp quá",
+  "meaning": "Very beautiful",
+  "situation": "shopping",
+  "priority": 200,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-201",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi cần gọi điện",
+  "meaning": "I need to make a phone call",
+  "situation": "emergency",
+  "priority": 201,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-202",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi nên đi đâu chơi?",
+  "meaning": "Where should I go?",
+  "situation": "smalltalk",
+  "priority": 202,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-203",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cái này tiếng Việt gọi là gì?",
+  "meaning": "What is this called in Vietnamese?",
+  "situation": "greetings",
+  "priority": 203,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-204",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "hai nghìn",
+  "meaning": "two thousand",
+  "situation": "numbers",
+  "priority": 204,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-205",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Ăn ở đây",
+  "meaning": "To eat here",
+  "situation": "food",
+  "priority": 205,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-206",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi muốn xuống ở đây",
+  "meaning": "I want to get off here",
+  "situation": "transport",
+  "priority": 206,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-207",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Có thể đổi phòng không?",
+  "meaning": "Can I change rooms?",
+  "situation": "hotel",
+  "priority": 207,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-208",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cho tôi xem cái kia",
+  "meaning": "Show me that one, please",
+  "situation": "shopping",
+  "priority": 208,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-209",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cho tôi mượn điện thoại",
+  "meaning": "Can I borrow your phone?",
+  "situation": "emergency",
+  "priority": 209,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-210",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Vui quá",
+  "meaning": "So much fun",
+  "situation": "smalltalk",
+  "priority": 210,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-211",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi không biết",
+  "meaning": "I don't know",
+  "situation": "greetings",
+  "priority": 211,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-212",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "năm nghìn",
+  "meaning": "five thousand",
+  "situation": "numbers",
+  "priority": 212,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-213",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Một cà phê sữa đá",
+  "meaning": "One iced milk coffee",
+  "situation": "food",
+  "priority": 213,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-214",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Ở bên trái",
+  "meaning": "On the left",
+  "situation": "transport",
+  "priority": 214,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-215",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Phòng ồn quá",
+  "meaning": "The room is too noisy",
+  "situation": "hotel",
+  "priority": 215,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-216",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Hàng thật không?",
+  "meaning": "Is it genuine?",
+  "situation": "shopping",
+  "priority": 216,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-217",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Thuốc này uống thế nào?",
+  "meaning": "How do I take this medicine?",
+  "situation": "emergency",
+  "priority": 217,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-218",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi mệt",
+  "meaning": "I'm tired",
+  "situation": "smalltalk",
+  "priority": 218,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-219",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Đợi một chút",
+  "meaning": "Wait a moment",
+  "situation": "greetings",
+  "priority": 219,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-220",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "mười nghìn",
+  "meaning": "ten thousand",
+  "situation": "numbers",
+  "priority": 220,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-221",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Một cà phê đen",
+  "meaning": "One black coffee",
+  "situation": "food",
+  "priority": 221,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-222",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Ở bên phải",
+  "meaning": "On the right",
+  "situation": "transport",
+  "priority": 222,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-223",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Thang máy ở đâu?",
+  "meaning": "Where is the lift?",
+  "situation": "hotel",
+  "priority": 223,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-224",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi sẽ quay lại sau",
+  "meaning": "I'll come back later",
+  "situation": "shopping",
+  "priority": 224,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-225",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi bị say xe",
+  "meaning": "I'm carsick",
+  "situation": "emergency",
+  "priority": 225,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-226",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi đi một mình",
+  "meaning": "I'm travelling alone",
+  "situation": "smalltalk",
+  "priority": 226,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-227",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "hai mươi nghìn",
+  "meaning": "twenty thousand",
+  "situation": "numbers",
+  "priority": 227,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-228",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Một trà đá",
+  "meaning": "One iced tea",
+  "situation": "food",
+  "priority": 228,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-229",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Ở đằng kia",
+  "meaning": "Over there",
+  "situation": "transport",
+  "priority": 229,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-230",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cho tôi mượn bộ sạc",
+  "meaning": "Can I borrow a charger?",
+  "situation": "hotel",
+  "priority": 230,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-231",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Thôi, cảm ơn",
+  "meaning": "No, thank you",
+  "situation": "shopping",
+  "priority": 231,
+  "note": "Polite way to walk away",
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-232",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi bị cảm",
+  "meaning": "I have a cold",
+  "situation": "emergency",
+  "priority": 232,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-233",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi đi với bạn",
+  "meaning": "I'm travelling with a friend",
+  "situation": "smalltalk",
+  "priority": 233,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-234",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "năm mươi nghìn",
+  "meaning": "fifty thousand",
+  "situation": "numbers",
+  "priority": 234,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-235",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cho tôi một chai bia",
+  "meaning": "A bottle of beer, please",
+  "situation": "food",
+  "priority": 235,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-236",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Ở góc đường",
+  "meaning": "At the corner",
+  "situation": "transport",
+  "priority": 236,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-237",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Có két sắt không?",
+  "meaning": "Is there a safe?",
+  "situation": "hotel",
+  "priority": 237,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-238",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Đổi tiền ở đâu?",
+  "meaning": "Where can I change money?",
+  "situation": "shopping",
+  "priority": 238,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-239",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Đồn công an ở đâu?",
+  "meaning": "Where is the police station?",
+  "situation": "emergency",
+  "priority": 239,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-240",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Đây là bạn tôi",
+  "meaning": "This is my friend",
+  "situation": "smalltalk",
+  "priority": 240,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-241",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "một trăm nghìn",
+  "meaning": "one hundred thousand",
+  "situation": "numbers",
+  "priority": 241,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-242",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Một cốc bia hơi",
+  "meaning": "A glass of draught beer",
+  "situation": "food",
+  "priority": 242,
+  "note": "Hanoi's famous fresh beer",
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-243",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Lối ra ở đâu?",
+  "meaning": "Where is the exit?",
+  "situation": "transport",
+  "priority": 243,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-244",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Phòng rất đẹp, cảm ơn",
+  "meaning": "The room is lovely, thank you",
+  "situation": "hotel",
+  "priority": 244,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-245",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cây ATM ở đâu?",
+  "meaning": "Where is an ATM?",
+  "situation": "shopping",
+  "priority": 245,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-246",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi không uống rượu",
+  "meaning": "I don't drink alcohol",
+  "situation": "smalltalk",
+  "priority": 246,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-247",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "hai trăm nghìn",
+  "meaning": "two hundred thousand",
+  "situation": "numbers",
+  "priority": 247,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-248",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Chúc sức khỏe!",
+  "meaning": "Cheers! (To your health)",
+  "situation": "food",
+  "priority": 248,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-249",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Đi taxi hết bao nhiêu?",
+  "meaning": "How much is it by taxi?",
+  "situation": "transport",
+  "priority": 249,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-250",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi sẽ đến muộn",
+  "meaning": "I'll arrive late",
+  "situation": "hotel",
+  "priority": 250,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-251",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi muốn mua sim điện thoại",
+  "meaning": "I want to buy a phone SIM card",
+  "situation": "shopping",
+  "priority": 251,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-252",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Thật à?",
+  "meaning": "Really?",
+  "situation": "smalltalk",
+  "priority": 252,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-253",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "năm trăm nghìn",
+  "meaning": "five hundred thousand",
+  "situation": "numbers",
+  "priority": 253,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-254",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi no rồi",
+  "meaning": "I'm full",
+  "situation": "food",
+  "priority": 254,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-255",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Thuê xe máy ở đâu?",
+  "meaning": "Where can I rent a motorbike?",
+  "situation": "transport",
+  "priority": 255,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-256",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Làm ơn gọi tôi dậy lúc sáu giờ",
+  "meaning": "Please wake me at six",
+  "situation": "hotel",
+  "priority": 256,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-257",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cái này làm bằng gì?",
+  "meaning": "What is this made of?",
+  "situation": "shopping",
+  "priority": 257,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-258",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Hay quá",
+  "meaning": "How interesting",
+  "situation": "smalltalk",
+  "priority": 258,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-259",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "một triệu",
+  "meaning": "one million",
+  "situation": "numbers",
+  "priority": 259,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-260",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi đói",
+  "meaning": "I'm hungry",
+  "situation": "food",
+  "priority": 260,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-261",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Gần đây có cây xăng không?",
+  "meaning": "Is there a petrol station near here?",
+  "situation": "transport",
+  "priority": 261,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-262",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi muốn mua quà lưu niệm",
+  "meaning": "I want to buy souvenirs",
+  "situation": "shopping",
+  "priority": 262,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-263",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi hiểu rồi",
+  "meaning": "I understand now",
+  "situation": "smalltalk",
+  "priority": 263,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-264",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "hai triệu",
+  "meaning": "two million",
+  "situation": "numbers",
+  "priority": 264,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-265",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Tôi khát",
+  "meaning": "I'm thirsty",
+  "situation": "food",
+  "priority": 265,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-266",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Đợi tôi ở đây",
+  "meaning": "Wait for me here",
+  "situation": "transport",
+  "priority": 266,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-267",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Có giảm giá không?",
+  "meaning": "Is there a discount?",
+  "situation": "shopping",
+  "priority": 267,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-268",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Chúc mừng năm mới",
+  "meaning": "Happy New Year",
+  "situation": "smalltalk",
+  "priority": 268,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-269",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Bao nhiêu?",
+  "meaning": "How many? / How much?",
+  "situation": "numbers",
+  "priority": 269,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-270",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Có thực đơn tiếng Anh không?",
+  "meaning": "Is there an English menu?",
+  "situation": "food",
+  "priority": 270,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-271",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Gói giúp tôi",
+  "meaning": "Please wrap it",
+  "situation": "shopping",
+  "priority": 271,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-272",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cảm ơn anh đã giúp",
+  "meaning": "Thank you for your help (to a man)",
+  "situation": "smalltalk",
+  "priority": 272,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-273",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Mấy giờ rồi?",
+  "meaning": "What time is it?",
+  "situation": "numbers",
+  "priority": 273,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-274",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Đây không phải món tôi gọi",
+  "meaning": "This isn't what I ordered",
+  "situation": "food",
+  "priority": 274,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-275",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Bây giờ là ba giờ",
+  "meaning": "It's three o'clock",
+  "situation": "numbers",
+  "priority": 275,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-276",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Còn bàn không?",
+  "meaning": "Are there any free tables?",
+  "situation": "food",
+  "priority": 276,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-277",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "hôm nay",
+  "meaning": "today",
+  "situation": "numbers",
+  "priority": 277,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-278",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Ngon lắm, cảm ơn",
+  "meaning": "Very tasty, thank you",
+  "situation": "food",
+  "priority": 278,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-279",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "ngày mai",
+  "meaning": "tomorrow",
+  "situation": "numbers",
+  "priority": 279,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-280",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cho tôi hóa đơn",
+  "meaning": "Can I have a receipt?",
+  "situation": "food",
+  "priority": 280,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-281",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "hôm qua",
+  "meaning": "yesterday",
+  "situation": "numbers",
+  "priority": 281,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-282",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cho tôi xin đá",
+  "meaning": "Some ice, please",
+  "situation": "food",
+  "priority": 282,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-283",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "một người",
+  "meaning": "one person",
+  "situation": "numbers",
+  "priority": 283,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-284",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Ít muối",
+  "meaning": "Less salt",
+  "situation": "food",
+  "priority": 284,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-285",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "hai người",
+  "meaning": "two people",
+  "situation": "numbers",
+  "priority": 285,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-286",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Không cho hành",
+  "meaning": "No onions, please",
+  "situation": "food",
+  "priority": 286,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-287",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Không cho rau mùi",
+  "meaning": "No coriander, please",
+  "situation": "food",
+  "priority": 287,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-288",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cho tôi một bánh mì",
+  "meaning": "One bánh mì, please",
+  "situation": "food",
+  "priority": 288,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-289",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cho tôi một suất cơm",
+  "meaning": "One portion of rice, please",
+  "situation": "food",
+  "priority": 289,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-290",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cho thêm cơm",
+  "meaning": "More rice, please",
+  "situation": "food",
+  "priority": 290,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-291",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Nóng hay lạnh?",
+  "meaning": "Hot or cold?",
+  "situation": "food",
+  "priority": 291,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-292",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Cho tôi một cốc sinh tố xoài",
+  "meaning": "A mango smoothie, please",
+  "situation": "food",
+  "priority": 292,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-293",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Gần đây có quán phở không?",
+  "meaning": "Is there a phở place near here?",
+  "situation": "food",
+  "priority": 293,
+  "checked": false
+ },
+ {
+  "id": "vi-phrase-294",
+  "lang": "vi",
+  "kind": "phrase",
+  "text": "Đặc sản ở đây là gì?",
+  "meaning": "What's the local specialty?",
+  "situation": "food",
+  "priority": 294,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-001",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Lối ra",
+  "meaning": "Exit",
+  "situation": "transport",
+  "priority": 1,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-002",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Lối vào",
+  "meaning": "Entrance",
+  "situation": "transport",
+  "priority": 2,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-003",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Nhà vệ sinh",
+  "meaning": "Toilet",
+  "situation": "transport",
+  "priority": 3,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-004",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Nam",
+  "meaning": "Men",
+  "situation": "transport",
+  "priority": 4,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-005",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Nữ",
+  "meaning": "Women",
+  "situation": "transport",
+  "priority": 5,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-006",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Mở cửa",
+  "meaning": "Open",
+  "situation": "shopping",
+  "priority": 6,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-007",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Đóng cửa",
+  "meaning": "Closed",
+  "situation": "shopping",
+  "priority": 7,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-008",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Đẩy",
+  "meaning": "Push",
+  "situation": "shopping",
+  "priority": 8,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-009",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Kéo",
+  "meaning": "Pull",
+  "situation": "shopping",
+  "priority": 9,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-010",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Cấm hút thuốc",
+  "meaning": "No smoking",
+  "situation": "emergency",
+  "priority": 10,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-011",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Cấm vào",
+  "meaning": "No entry",
+  "situation": "emergency",
+  "priority": 11,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-012",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Nguy hiểm",
+  "meaning": "Danger",
+  "situation": "emergency",
+  "priority": 12,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-013",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Lối thoát hiểm",
+  "meaning": "Emergency exit",
+  "situation": "emergency",
+  "priority": 13,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-014",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Giảm giá",
+  "meaning": "Discount / Sale",
+  "situation": "shopping",
+  "priority": 14,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-015",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Khuyến mãi",
+  "meaning": "Special offer",
+  "situation": "shopping",
+  "priority": 15,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-016",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Giá",
+  "meaning": "Price",
+  "situation": "shopping",
+  "priority": 16,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-017",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "đồng",
+  "meaning": "dong (currency)",
+  "situation": "shopping",
+  "priority": 17,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-018",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Thực đơn",
+  "meaning": "Menu",
+  "situation": "food",
+  "priority": 18,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-019",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Phở bò",
+  "meaning": "Beef phở",
+  "situation": "food",
+  "priority": 19,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-020",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Phở gà",
+  "meaning": "Chicken phở",
+  "situation": "food",
+  "priority": 20,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-021",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Bún chả",
+  "meaning": "Grilled pork with rice noodles",
+  "situation": "food",
+  "priority": 21,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-022",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Bánh mì",
+  "meaning": "Vietnamese baguette sandwich",
+  "situation": "food",
+  "priority": 22,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-023",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Bánh cuốn",
+  "meaning": "Steamed rice rolls",
+  "situation": "food",
+  "priority": 23,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-024",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Nem rán",
+  "meaning": "Fried spring rolls (Northern name)",
+  "situation": "food",
+  "priority": 24,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-025",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Cơm rang",
+  "meaning": "Fried rice (Northern name)",
+  "situation": "food",
+  "priority": 25,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-026",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Cà phê sữa đá",
+  "meaning": "Iced milk coffee",
+  "situation": "food",
+  "priority": 26,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-027",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Trà đá",
+  "meaning": "Iced tea",
+  "situation": "food",
+  "priority": 27,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-028",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Nước mía",
+  "meaning": "Sugarcane juice",
+  "situation": "food",
+  "priority": 28,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-029",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Bia hơi",
+  "meaning": "Draught beer",
+  "situation": "food",
+  "priority": 29,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-030",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Sinh tố",
+  "meaning": "Smoothie",
+  "situation": "food",
+  "priority": 30,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-031",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Chè",
+  "meaning": "Sweet dessert soup",
+  "situation": "food",
+  "priority": 31,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-032",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Xôi",
+  "meaning": "Sticky rice",
+  "situation": "food",
+  "priority": 32,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-033",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Gà",
+  "meaning": "Chicken",
+  "situation": "food",
+  "priority": 33,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-034",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Bò",
+  "meaning": "Beef",
+  "situation": "food",
+  "priority": 34,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-035",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Lợn",
+  "meaning": "Pork (Northern)",
+  "situation": "food",
+  "priority": 35,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-036",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Tôm",
+  "meaning": "Shrimp",
+  "situation": "food",
+  "priority": 36,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-037",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Cá",
+  "meaning": "Fish",
+  "situation": "food",
+  "priority": 37,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-038",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Rau",
+  "meaning": "Vegetables / herbs",
+  "situation": "food",
+  "priority": 38,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-039",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Hiệu thuốc",
+  "meaning": "Pharmacy",
+  "situation": "emergency",
+  "priority": 39,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-040",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Bệnh viện",
+  "meaning": "Hospital",
+  "situation": "emergency",
+  "priority": 40,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-041",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Ngân hàng",
+  "meaning": "Bank",
+  "situation": "shopping",
+  "priority": 41,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-042",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Chợ",
+  "meaning": "Market",
+  "situation": "shopping",
+  "priority": 42,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-043",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Siêu thị",
+  "meaning": "Supermarket",
+  "situation": "shopping",
+  "priority": 43,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-044",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Khách sạn",
+  "meaning": "Hotel",
+  "situation": "hotel",
+  "priority": 44,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-045",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Nhà hàng",
+  "meaning": "Restaurant",
+  "situation": "food",
+  "priority": 45,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-046",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Ga",
+  "meaning": "Train station",
+  "situation": "transport",
+  "priority": 46,
+  "checked": false
+ },
+ {
+  "id": "vi-sign-047",
+  "lang": "vi",
+  "kind": "sign",
+  "text": "Bến xe",
+  "meaning": "Bus station",
+  "situation": "transport",
+  "priority": 47,
+  "checked": false
+ }
+]
