@@ -18,10 +18,18 @@ npm run build     # production build in dist/
 npm run preview   # serve the production build (offline/PWA works here)
 ```
 
+## Publish
+
+Live at https://seakhong137.github.io/travel-phrases/ (GitHub Pages, `gh-pages` branch).
+After changes, run:
+
+```bash
+npm run deploy
+```
+
 ## On the iPhone
 
-The microphone only works over HTTPS, so publish `dist/` to any free static host that
-serves HTTPS (for example GitHub Pages, Netlify or Cloudflare Pages). Then on the iPhone:
+Open the site above in Safari, then:
 
 1. Open the site in Safari → Share → **Add to Home Screen** (works offline after that).
 2. Settings › Accessibility › Spoken Content › Voices → install the **Enhanced**
