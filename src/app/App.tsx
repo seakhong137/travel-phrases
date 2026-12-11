@@ -11,6 +11,7 @@ import { Talk } from '../screens/Talk';
 import { Icon, type IconName } from './Icon';
 import { useEffect } from 'preact/hooks';
 import { startOfflineAudio } from '../audio/offline';
+import { applyTheme } from './theme';
 
 const NAV: { screen: Screen; label: string; icon: IconName }[] = [
   { screen: 'home', label: 'Home', icon: 'home' },
@@ -36,7 +37,8 @@ function Body() {
 }
 
 function Shell() {
-  const { screen, go } = useAppState();
+  const { screen, go, settings } = useAppState();
+  useEffect(() => applyTheme(settings.theme ?? 'system'), [settings.theme]);
   // Fetch any recordings not yet saved, in the background, separate from app updates.
   useEffect(() => {
     const run = () => { if (navigator.onLine !== false) void startOfflineAudio(); };

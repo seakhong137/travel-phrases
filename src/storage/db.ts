@@ -7,6 +7,8 @@ export interface Settings {
   newPerDay: Record<Lang, number>;
   openrouterKey?: string;
   aiModel?: Record<Lang, string>;
+  /** Colour theme; missing means follow the phone ('system'). */
+  theme?: 'system' | 'light' | 'dark';
 }
 
 export const DEFAULT_SETTINGS: Settings = { lang: 'vi', newPerDay: { vi: 12, zh: 6 } };

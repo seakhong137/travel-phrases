@@ -45,6 +45,17 @@ export function Settings() {
   return (
     <section>
       <h2>Settings</h2>
+      <div class="field">
+        <span>Appearance</span>
+        <div class="segmented" role="group" aria-label="Appearance">
+          {([['system', 'Automatic'], ['light', 'Light'], ['dark', 'Dark']] as const).map(([t, label]) => {
+            const on = (settings.theme ?? 'system') === t;
+            return (
+              <button key={t} class={on ? 'on' : ''} aria-pressed={on} onClick={() => updateSettings({ theme: t })}>{label}</button>
+            );
+          })}
+        </div>
+      </div>
       <OfflineAudio />
       {(['vi', 'zh'] as const).map((l) => {
         const label = `New ${NAMES[l]} phrases per day`;
