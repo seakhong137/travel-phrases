@@ -50,3 +50,13 @@ export async function loadRecording(lang: Lang, itemId: string): Promise<Blob | 
   const rec = await get<StoredRecording>(`rec:${lang}:${itemId}`);
   return rec ? new Blob([rec.data], { type: rec.type }) : undefined;
 }
+
+/** Reviews done per local day (both languages), for the streak and weekly chart. */
+export async function loadActivity(): Promise<Record<string, number>> {
+  return (await get<Record<string, number>>('activity')) ?? {};
+}
+export async function logActivity(day: string): Promise<void> {
+  const a = await loadActivity();
+  a[day] = (a[day] ?? 0) + 1;
+  await set('activity', a);
+}

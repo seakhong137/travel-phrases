@@ -1,4 +1,4 @@
-import { render, screen, fireEvent, waitFor } from '@testing-library/preact';
+import { render, screen, fireEvent, waitFor, within } from '@testing-library/preact';
 import { clear } from 'idb-keyval';
 import type { Item } from '../content/types';
 
@@ -9,7 +9,7 @@ vi.mock('../audio/speak', () => ({
 }));
 
 import { App } from '../app/App';
-import { loadFavourites, saveCardState, saveSettings, loadProgress } from '../storage/db';
+import { loadFavourites, saveCardState, saveSettings, loadProgress, loadActivity } from '../storage/db';
 import { newCard } from '../learn/srs';
 import { todayLocal } from '../learn/date';
 
@@ -103,9 +103,31 @@ test('Progress shows learned, due and weak counts', async () => {
   await saveCardState('vi', 'vi-phrase-001', { ...newCard(T), reps: 2, due: T });
   await saveCardState('vi', 'vi-phrase-002', { ...newCard(T), reps: 0, lapses: 3, due: T });
   await open('#/progress');
-  expect(await screen.findByText('Learned: 1')).toBeTruthy();
-  expect(screen.getByText('Due today: 2')).toBeTruthy();
-  expect(screen.getByText('Weak: 1')).toBeTruthy();
+  expect(await screen.findByLabelText('Learned: 1')).toBeTruthy();
+  expect(screen.getByLabelText('Due today: 2')).toBeTruthy();
+  expect(screen.getByLabelText('Needs work: 1')).toBeTruthy();
+  expect(screen.getByText(/1 of 341/)).toBeTruthy();
+  // The weak phrase is listed so you can go over it.
+  const weak = screen.getByRole('region', { name: 'Needs work' });
+  expect(within(weak).getByText('Cảm ơn')).toBeTruthy();
+});
+
+test('Progress shows each topic with learned out of total', async () => {
+  const T = todayLocal();
+  await saveCardState('vi', 'vi-phrase-001', { ...newCard(T), reps: 2, due: T });
+  await open('#/progress');
+  const topics = await screen.findByRole('region', { name: 'By topic' });
+  expect(within(topics).getAllByRole('listitem')).toHaveLength(8);
+  expect(within(topics).getByLabelText(/Greetings: 1 of \d+ learned/)).toBeTruthy();
+});
+
+test('practising records today in the streak', async () => {
+  await open('#/practice');
+  fireEvent.click(await screen.findByRole('button', { name: 'Show meaning' }));
+  fireEvent.click(screen.getByRole('button', { name: 'Good' }));
+  await waitFor(async () => expect((await loadActivity())[todayLocal()]).toBe(1));
+  location.hash = '#/progress';
+  expect(await screen.findByText('1-day streak')).toBeTruthy();
 });
 
 test('Progress import shows errors and success', async () => {

@@ -5,8 +5,7 @@ import type { Lang } from '../content/types';
 import { review, newCard, type CardState, type Rating } from '../learn/srs';
 import { todayLocal } from '../learn/date';
 import {
-  DEFAULT_SETTINGS, loadProgress, loadSettings, saveCardState, saveSettings, type Settings,
-} from '../storage/db';
+  DEFAULT_SETTINGS, loadProgress, loadSettings, saveCardState, saveSettings, type Settings, logActivity } from '../storage/db';
 
 export type Screen = 'home' | 'practice' | 'speak' | 'phrasebook' | 'read' | 'progress' | 'settings' | 'talk';
 const SCREENS: Screen[] = ['home', 'practice', 'speak', 'phrasebook', 'read', 'progress', 'settings', 'talk'];
@@ -87,6 +86,7 @@ export function AppStateProvider({ children }: { children: ComponentChildren }) 
     const next = review(prev, rating, today);
     setProgress((p) => ({ ...p, [itemId]: next }));
     await saveCardState(lang, itemId, next);
+    await logActivity(today);
   }, [settings.lang, progress]);
 
   const reloadProgress = useCallback(async () => {
