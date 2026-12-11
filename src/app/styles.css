@@ -201,3 +201,4 @@ section > button:first-child:not(.primary) { margin-bottom: 4px; }
 .tone-pink-fill { background: #d4537e; } .tone-red-fill { background: #e24b4a; }
 .backup { background: var(--card); border-radius: var(--radius); padding: 2px 18px 16px; box-shadow: var(--shadow); margin-top: 22px; }
 .backup input[type='file'] { font-size: 0.9rem; }
+.version { text-align: center; font-size: 0.8rem; margin-top: 28px; }

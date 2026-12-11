@@ -32,3 +32,8 @@ test('a saved Light theme is applied when the app opens', async () => {
   render(<App />);
   await waitFor(() => expect(root.dataset.theme).toBe('light'));
 });
+
+test('Settings shows which version of the app is running', async () => {
+  render(<App />);
+  expect(await screen.findByText(/^Version \d{1,2} [A-Z][a-z]{2} \d{4}, \d{2}:\d{2}$/)).toBeTruthy();
+});

@@ -5,6 +5,14 @@ import { DEFAULT_MODEL } from '../ai/scenarios';
 import type { Lang } from '../content/types';
 import { startOfflineAudio, useOfflineAudio } from '../audio/offline';
 
+/** e.g. "Version 11 Dec 2026, 20:41" — when this copy was built, in local time. */
+function versionLabel(iso: string): string {
+  const d = new Date(iso);
+  const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  const p = (n: number) => String(n).padStart(2, '0');
+  return `Version ${d.getDate()} ${MONTHS[d.getMonth()]} ${d.getFullYear()}, ${p(d.getHours())}:${p(d.getMinutes())}`;
+}
+
 function OfflineAudio() {
   const s = useOfflineAudio();
   if (typeof caches === 'undefined' || !s.total) return null;
@@ -111,6 +119,7 @@ export function Settings() {
           </label>
         );
       })}
+      <p class="muted version">{versionLabel(__BUILD_TIME__)}</p>
     </section>
   );
 }
